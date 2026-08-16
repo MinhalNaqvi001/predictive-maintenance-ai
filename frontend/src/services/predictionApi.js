@@ -2,7 +2,9 @@
 // Real API call to FastAPI backend
 // ============================================
 
-const API_URL = "http://127.0.0.1:8000/api/v1/predict";
+const API_URL = import.meta.env.VITE_API_URL 
+  ? `${import.meta.env.VITE_API_URL}/api/v1/predict`
+  : "http://127.0.0.1:8000/api/v1/predict";
 
 export const runPrediction = async (sensorData) => {
   try {
