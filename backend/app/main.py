@@ -13,7 +13,7 @@ app = FastAPI(
 # ========== ADD CORS HERE ==========
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],          # Allow all origins (for development)
+    allow_origins=["*"],          # or a list of domains
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
